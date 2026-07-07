@@ -1,0 +1,22 @@
+To: cirdeeq001@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-CF704E16-20260514153531
+Queued At: 2026-05-14 15:35:51
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-CF704E16-20260514153531
+- Departure: Niger, Nigeria
+- Destination: Lagos
+- Distance: 512.1 km
+- Estimated Duration: 6 hrs
+- Travel Date: 2026-06-11
+- Seat Number: 1A
+- Fare Amount: ₦153,615.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/index.php?page=download-receipt&reference=TRP-CF704E16-20260514153531
+
+Thank you for choosing TripNaija.

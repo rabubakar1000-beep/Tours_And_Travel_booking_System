@@ -1,0 +1,15 @@
+To: danhabu010@gmail.com
+Subject: TripNaija Password Reset Request
+Queued At: 2026-06-06 14:47:34
+
+Hello sani,
+
+We received a request to reset your TripNaija password.
+
+Reset your password using this secure link:
+http://localhost/tripnaija/tripnaija/index.php?page=reset-password&email=danhabu010%40gmail.com&token=02dc0f48d2781e6e3cafd01a5d4845c33bf754fc11f8197e62ac4153580b2213
+
+This link expires in 60 minutes.
+If you did not request this reset, you can safely ignore this email.
+
+TripNaija

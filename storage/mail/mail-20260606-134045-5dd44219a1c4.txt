@@ -1,0 +1,22 @@
+To: rufaidah@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-0E4165D9-20260606134033
+Queued At: 2026-06-06 13:40:45
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-0E4165D9-20260606134033
+- Departure: Abuja, Municipal Area Council, Federal Capital Territory
+- Destination: Port-Harcourt, Rivers, Nigeria
+- Distance: 480.6 km
+- Estimated Duration: 1 hrs 13 mins
+- Travel Date: 2026-06-26
+- Seat Number: 1B
+- Fare Amount: ₦144,174.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/tripnaija/index.php?page=download-receipt&reference=TRP-0E4165D9-20260606134033
+
+Thank you for choosing TripNaija.

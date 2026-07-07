@@ -1,0 +1,15 @@
+To: muciya001@gmail.com
+Subject: TripNaija Password Reset Request
+Queued At: 2026-06-06 14:44:42
+
+Hello Abubakar Rabiu,
+
+We received a request to reset your TripNaija password.
+
+Reset your password using this secure link:
+http://localhost/tripnaija/tripnaija/index.php?page=reset-password&email=muciya001%40gmail.com&token=b371051fa2b4be2791a02fb0646da95bbf326be96bbdfbaf8b75e25c08bc6776
+
+This link expires in 60 minutes.
+If you did not request this reset, you can safely ignore this email.
+
+TripNaija

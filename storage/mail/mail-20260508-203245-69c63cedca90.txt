@@ -1,0 +1,17 @@
+To: cirdeeq001@gmail.com
+Subject: TripNaija Payment Successful - TRP-38E8F47F-20260508203227
+Queued At: 2026-05-08 20:32:45
+
+Payment Successful
+
+Hello Abubakar Rabiu,
+Your booking payment has been received successfully.
+
+Booking Reference: TRP-38E8F47F-20260508203227
+Payment Status: Paid
+Flight/Package: nazir muhammad inuwa
+Departure: Lagos
+Destination: FCT Abuja
+Travel Date: 2026-05-15
+
+TripNaija

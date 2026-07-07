@@ -1,0 +1,22 @@
+To: addddd@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-550D1D19-20260606184416
+Queued At: 2026-06-06 18:45:04
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-550D1D19-20260606184416
+- Departure: Lagos
+- Destination: Kano
+- Distance: 835.5 km
+- Estimated Duration: 1 hrs 55 mins
+- Travel Date: 2026-06-25
+- Seat Number: 1B
+- Fare Amount: ₦250,641.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/tripnaija/index.php?page=download-receipt&reference=TRP-550D1D19-20260606184416
+
+Thank you for choosing TripNaija.

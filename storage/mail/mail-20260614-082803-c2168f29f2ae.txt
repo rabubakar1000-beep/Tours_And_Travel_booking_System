@@ -1,0 +1,26 @@
+To: rabubakar1000@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-7FBCB0A0-20260614082701
+Queued At: 2026-06-14 08:28:03
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-7FBCB0A0-20260614082701
+- Departure: Borno, Nigeria
+- Destination: Kano
+- Distance: 513.2 km
+- Estimated Duration: 1 hrs 17 mins
+- Trip Type: Round Trip (Return)
+- Departure Travel: 19 Jun 2026 at 11AM
+- Return Travel: 20 Jun 2026 at 8PM
+- Leaving Time: 11AM
+- Seat Number: 1B
+- Fare Breakdown: Departure: ₦153,948.00 | Return: ₦153,948.00
+- Fare Amount: ₦307,896.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/tripnaija/index.php?page=download-receipt&reference=TRP-7FBCB0A0-20260614082701
+
+Thank you for choosing TripNaija.

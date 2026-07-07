@@ -1,0 +1,23 @@
+To: mninuwakarim@gmail.com
+Subject: Your Flight Booking Confirmation
+Queued At: 2026-05-08 20:55:30
+
+Dear Abubakar Rabiu,
+
+Your flight booking has been confirmed successfully.
+
+Booking Details:
+
+- Booking Reference: TRP-36235620-20260508205528
+- Departure: Kano
+- Destination: Taraba
+- Travel Date: 2026-05-22
+- Seat Number: To be assigned at check-in
+- Payment Status: Unpaid
+
+Please arrive at the airport at least 2 hours before departure.
+
+Thank you for choosing our service.
+
+Best Regards,
+Tours and Travel Booking System

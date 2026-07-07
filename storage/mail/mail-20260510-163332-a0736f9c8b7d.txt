@@ -1,0 +1,19 @@
+To: mninuwakarim@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-0E0EF243-20260510163320
+Queued At: 2026-05-10 16:33:32
+
+Hello musa sani,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-0E0EF243-20260510163320
+- Departure: Kano
+- Destination: Abuja
+- Travel Date: 2026-05-15
+- Seat Number: 1A
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/index.php?page=download-receipt&reference=TRP-0E0EF243-20260510163320
+
+Thank you for choosing TripNaija.

@@ -1,0 +1,17 @@
+To: cirdeeq001@gmail.com
+Subject: TripNaija Payment Successful - TRP-FEE9404A-20260508205902
+Queued At: 2026-05-08 20:59:36
+
+Payment Successful
+
+Hello Abubakar Rabiu,
+Your booking payment has been received successfully.
+
+Booking Reference: TRP-FEE9404A-20260508205902
+Payment Status: Paid
+Flight/Package: Abuja Discovery Tour
+Departure: Kano
+Destination: Taraba
+Travel Date: 2026-05-29
+
+TripNaija

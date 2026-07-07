@@ -1,0 +1,22 @@
+To: mujaheedinuwa8@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-70C13977-20260514135752
+Queued At: 2026-05-14 13:59:25
+
+Hello MUJAHEED INUWA,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-70C13977-20260514135752
+- Departure: Niger, Nigeria
+- Destination: Lagos
+- Distance: 512.1 km
+- Estimated Duration: 6 hrs
+- Travel Date: 2026-06-11
+- Seat Number: 2A
+- Fare Amount: ₦153,615.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/index.php?page=download-receipt&reference=TRP-70C13977-20260514135752
+
+Thank you for choosing TripNaija.

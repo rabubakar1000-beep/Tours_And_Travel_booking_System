@@ -1,0 +1,22 @@
+To: fgffgdfdf@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-EED1F9B8-20260609144225
+Queued At: 2026-06-09 14:42:39
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-EED1F9B8-20260609144225
+- Departure: Katsina
+- Destination: Abuja, Municipal Area Council, Federal Capital Territory
+- Distance: 436.8 km
+- Estimated Duration: 1 hrs 7 mins
+- Travel Date: 2026-06-18
+- Seat Number: 1C
+- Fare Amount: ₦131,034.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/tripnaija/index.php?page=download-receipt&reference=TRP-EED1F9B8-20260609144225
+
+Thank you for choosing TripNaija.

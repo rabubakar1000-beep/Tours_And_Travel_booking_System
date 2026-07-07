@@ -1,0 +1,19 @@
+To: cirdeeq001@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-6937FD17-20260510160230
+Queued At: 2026-05-10 16:03:18
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-6937FD17-20260510160230
+- Departure: Lagos
+- Destination: Kano
+- Travel Date: 2026-05-15
+- Seat Number: 1A
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/index.php?page=download-receipt&reference=TRP-6937FD17-20260510160230
+
+Thank you for choosing TripNaija.

@@ -1,0 +1,22 @@
+To: mninuwakarim@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-38A42B13-20260514153616
+Queued At: 2026-05-14 15:36:29
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-38A42B13-20260514153616
+- Departure: Lagos
+- Destination: Abuja
+- Distance: 726.5 km
+- Estimated Duration: 8 hrs 37 mins
+- Travel Date: 2026-05-20
+- Seat Number: 1A
+- Fare Amount: ₦217,947.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/index.php?page=download-receipt&reference=TRP-38A42B13-20260514153616
+
+Thank you for choosing TripNaija.

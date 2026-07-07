@@ -1,0 +1,22 @@
+To: muciya001@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-4844CF2A-20260606154757
+Queued At: 2026-06-06 15:50:37
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-4844CF2A-20260606154757
+- Departure: Lagos
+- Destination: Abuja, Municipal Area Council, Federal Capital Territory
+- Distance: 533.6 km
+- Estimated Duration: 1 hrs 19 mins
+- Travel Date: 2026-06-18
+- Seat Number: 1A
+- Fare Amount: ₦160,089.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/tripnaija/index.php?page=download-receipt&reference=TRP-4844CF2A-20260606154757
+
+Thank you for choosing TripNaija.

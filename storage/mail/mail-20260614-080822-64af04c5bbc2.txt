@@ -1,0 +1,25 @@
+To: rabubakar1000@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-AFA17DDC-20260614080744
+Queued At: 2026-06-14 08:08:22
+
+Hello Abubakar Rabiu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-AFA17DDC-20260614080744
+- Departure: Lagos
+- Destination: Abuja, Municipal Area Council, Federal Capital Territory
+- Distance: 533.6 km
+- Estimated Duration: 1 hrs 19 mins
+- Trip Type: Round Trip (Return)
+- Departure Travel: 25 Jun 2026 at 11AM
+- Return Travel: 27 Jun 2026 at 11AM
+- Leaving Time: 11AM
+- Seat Number: 1A
+- Fare Amount: ₦160,089.00
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/tripnaija/index.php?page=download-receipt&reference=TRP-AFA17DDC-20260614080744
+
+Thank you for choosing TripNaija.

@@ -1,0 +1,19 @@
+To: naimatu@gmail.com
+Subject: TripNaija Booking Confirmed - TRP-9D64A5AA-20260511141006
+Queued At: 2026-05-11 14:10:20
+
+Hello naimatu salisu,
+
+Your booking and payment have been confirmed successfully.
+
+Booking Details:
+- Booking Reference: TRP-9D64A5AA-20260511141006
+- Departure: Kano
+- Destination: Abuja
+- Travel Date: 2026-05-22
+- Seat Number: 1B
+- Payment Status: Paid
+
+Receipt Download: http://localhost/tripnaija/index.php?page=download-receipt&reference=TRP-9D64A5AA-20260511141006
+
+Thank you for choosing TripNaija.
